@@ -4,15 +4,18 @@ Servings: 6 Prep time: 20 min. Cook time: 55 min. Total time: 75 min.
 
 ## Ingredients
 
-- 1 lb cavatappi (or elbow pasta)
-- 3 1/2 cups of bite-size broccoli florets
-- 3 1/2 cups of 2% milk, reduced to 1 1/2 cups (homemade evaporated milk)
-- 1 1/2 cups of 2% milk
+### Homemade Evaporated Milk
+
+- 3 1/2 cups of 2% milk (reduces to 1 1/2 cups)
+
+### Cheese Sauce
+
 - 3 tablespoons of butter
-- 3 tablespoons of all purpose flour
 - 2 garlic cloves, minced
 - 1 jalapeño, finely diced
   * Leave some seeds in for more heat
+- 3 tablespoons of all purpose flour
+- 1 1/2 cups of 2% milk
 - 1 teaspoon of Dijon mustard
 - 20 oz of freshly shredded cheese
   * 7 oz mild white cheddar (Black Creek)
@@ -22,14 +25,21 @@ Servings: 6 Prep time: 20 min. Cook time: 55 min. Total time: 75 min.
 - 1/2 teaspoon of ground cumin
 - 1/4 teaspoon of cayenne
 - 1 teaspoon of salt, plus more to taste
-- Shrimp
-  * 1 lb large raw shrimp, peeled and deveined
-  * 1 tablespoon of olive oil
-  * 1/2 teaspoon of smoked paprika
-  * 1/4 teaspoon of ground cumin
-  * 1/8 teaspoon of cayenne
-  * Pinch of salt
-  * 1 lime wedge
+
+### Pasta & Broccoli
+
+- 1 lb cavatappi (or elbow pasta)
+- 3 1/2 cups of bite-size broccoli florets
+
+### Shrimp
+
+- 1 lb large raw shrimp, peeled and deveined
+- 1 tablespoon of olive oil
+- 1/2 teaspoon of smoked paprika
+- 1/4 teaspoon of ground cumin
+- 1/8 teaspoon of cayenne
+- Pinch of salt
+- 1 lime wedge
 
 ## Instructions
 
